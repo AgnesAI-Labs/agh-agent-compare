@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "agh-agent-compare",
+  "version": "4.1.0",
+  "canonicalId": "npm:dsh-agent-compare@4.1.0",
+  "originRepo": "lijiaqi-AI-Product-Manager/dsh-agent-compare",
+  "sourceDigest": "sha256:d78a0b3d9412aa229d832ebec7b62eb9efee81a0012d4cfcc282737937a2c419",
+  "candidateDigest": "sha256:4c950f1d9136514bd21d0895ff5956f93f91c15908669a8a7a377449a9d2eed9",
+  "updatedAt": "2026-12-20T11:55:16.191Z"
+}

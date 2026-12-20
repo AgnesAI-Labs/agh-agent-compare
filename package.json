@@ -1,0 +1,54 @@
+{
+  "name": "agh-agent-compare",
+  "version": "4.1.0",
+  "description": "Compare 2-6 candidate answers, files or directories for one idea: blind or open labels, per-candidate size and digest statistics, then review and adopt a winner.",
+  "type": "module",
+  "license": "MIT",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "lib",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "agent-compare",
+    "comparison",
+    "blind-review",
+    "code-comparison",
+    "workflow"
+  ],
+  "engines": {
+    "node": ">=24.10",
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "agentCompare",
+        "apiRange": "^5.0.0",
+        "id": "ext:agent-compare/main",
+        "inject": [
+          "tools",
+          "skills"
+        ]
+      }
+    ],
+    "provides": [
+      "tool"
+    ],
+    "metadata": {
+      "displayName": "Agent Compare",
+      "summary": "Compare candidate answers or files side by side, blind or open, then adopt one.",
+      "description": "Collects 2-6 candidate answers, files or directories for the same idea, snapshots them into a run record, reports comparable statistics under blind (A-F) or open labels, and records the adopted choice.",
+      "locales": {
+        "zh-CN": {
+          "displayName": "多方案对比",
+          "summary": "并排比较同一想法的多个候选答案或文件，可盲选或公开，并记录采用结果。",
+          "description": "收集同一想法的 2-6 个候选答案、文件或目录，写入对比记录并给出可比的统计信息，支持盲选（A-F）与公开身份，并记录被采用的方案。"
+        }
+      }
+    }
+  }
+}
